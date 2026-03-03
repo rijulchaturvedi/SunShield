@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* SunShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001 /* SunShieldApp.swift */; };
+		A10002 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002 /* OnboardingView.swift */; };
+		A10003 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003 /* MainTabView.swift */; };
+		A10004 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004 /* HistoryView.swift */; };
+		A10005 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005 /* SettingsView.swift */; };
+		A10006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10006 /* Assets.xcassets */; };
+		A10010 /* SkinProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* SkinProfile.swift */; };
+		A10011 /* UVDoseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* UVDoseEngine.swift */; };
+		A10012 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012 /* LocationManager.swift */; };
+		A10013 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* DataStore.swift */; };
+		A20001 /* SunShieldWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20001 /* SunShieldWatchApp.swift */; };
+		A20002 /* WatchDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20002 /* WatchDashboardView.swift */; };
+		A20003 /* DoseRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20003 /* DoseRingView.swift */; };
+		A20004 /* WatchOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20004 /* WatchOnboardingView.swift */; };
+		A20005 /* SunExposureComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20005 /* SunExposureComplication.swift */; };
+		A20006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20006 /* Assets.xcassets */; };
+		A20010 /* SkinProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* SkinProfile.swift */; };
+		A20011 /* UVDoseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* UVDoseEngine.swift */; };
+		A20012 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012 /* LocationManager.swift */; };
+		A20013 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* DataStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		503F2B472F56673900782EAA /* SunShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SunShield.entitlements; sourceTree = "<group>"; };
+		503F2B482F56677000782EAA /* SunShieldWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SunShieldWatch.entitlements; sourceTree = "<group>"; };
+		503F2B492F566EE300782EAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		503F2B4A2F566F2000782EAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B10001 /* SunShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunShieldApp.swift; sourceTree = "<group>"; };
+		B10002 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B10003 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B10004 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		B10005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10010 /* SkinProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkinProfile.swift; sourceTree = "<group>"; };
+		B10011 /* UVDoseEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UVDoseEngine.swift; sourceTree = "<group>"; };
+		B10012 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		B10013 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		B20001 /* SunShieldWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunShieldWatchApp.swift; sourceTree = "<group>"; };
+		B20002 /* WatchDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDashboardView.swift; sourceTree = "<group>"; };
+		B20003 /* DoseRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoseRingView.swift; sourceTree = "<group>"; };
+		B20004 /* WatchOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchOnboardingView.swift; sourceTree = "<group>"; };
+		B20005 /* SunExposureComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunExposureComplication.swift; sourceTree = "<group>"; };
+		B20006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C10000 /* SunShield.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunShield.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20000 /* SunShieldWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunShieldWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000 = {
+			isa = PBXGroup;
+			children = (
+				G10000 /* SunShield */,
+				G20000 /* SunShieldWatch */,
+				G30000 /* Shared */,
+				GP0000 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000 /* SunShield */ = {
+			isa = PBXGroup;
+			children = (
+				503F2B492F566EE300782EAA /* Info.plist */,
+				503F2B472F56673900782EAA /* SunShield.entitlements */,
+				B10001 /* SunShieldApp.swift */,
+				B10002 /* OnboardingView.swift */,
+				B10003 /* MainTabView.swift */,
+				B10004 /* HistoryView.swift */,
+				B10005 /* SettingsView.swift */,
+				B10006 /* Assets.xcassets */,
+			);
+			path = SunShield;
+			sourceTree = "<group>";
+		};
+		G20000 /* SunShieldWatch */ = {
+			isa = PBXGroup;
+			children = (
+				503F2B4A2F566F2000782EAA /* Info.plist */,
+				503F2B482F56677000782EAA /* SunShieldWatch.entitlements */,
+				B20001 /* SunShieldWatchApp.swift */,
+				B20002 /* WatchDashboardView.swift */,
+				B20003 /* DoseRingView.swift */,
+				B20004 /* WatchOnboardingView.swift */,
+				B20005 /* SunExposureComplication.swift */,
+				B20006 /* Assets.xcassets */,
+			);
+			path = SunShieldWatch;
+			sourceTree = "<group>";
+		};
+		G30000 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B10010 /* SkinProfile.swift */,
+				B10011 /* UVDoseEngine.swift */,
+				B10012 /* LocationManager.swift */,
+				B10013 /* DataStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		GP0000 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000 /* SunShield.app */,
+				C20000 /* SunShieldWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000 /* SunShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = XC10000 /* Build configuration list for PBXNativeTarget "SunShield" */;
+			buildPhases = (
+				S10000 /* Sources */,
+				R10000 /* Resources */,
+				F10000 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunShield;
+			productName = SunShield;
+			productReference = C10000 /* SunShield.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T20000 /* SunShieldWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = XC20000 /* Build configuration list for PBXNativeTarget "SunShieldWatch" */;
+			buildPhases = (
+				S20000 /* Sources */,
+				R20000 /* Resources */,
+				F20000 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunShieldWatch;
+			productName = SunShieldWatch;
+			productReference = C20000 /* SunShieldWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PRJ0000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = XC00000 /* Build configuration list for PBXProject "SunShield" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000;
+			productRefGroup = GP0000 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000 /* SunShield */,
+				T20000 /* SunShieldWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R20000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* SunShieldApp.swift in Sources */,
+				A10002 /* OnboardingView.swift in Sources */,
+				A10003 /* MainTabView.swift in Sources */,
+				A10004 /* HistoryView.swift in Sources */,
+				A10005 /* SettingsView.swift in Sources */,
+				A10010 /* SkinProfile.swift in Sources */,
+				A10011 /* UVDoseEngine.swift in Sources */,
+				A10012 /* LocationManager.swift in Sources */,
+				A10013 /* DataStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S20000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20001 /* SunShieldWatchApp.swift in Sources */,
+				A20002 /* WatchDashboardView.swift in Sources */,
+				A20003 /* DoseRingView.swift in Sources */,
+				A20004 /* WatchOnboardingView.swift in Sources */,
+				A20005 /* SunExposureComplication.swift in Sources */,
+				A20010 /* SkinProfile.swift in Sources */,
+				A20011 /* UVDoseEngine.swift in Sources */,
+				A20012 /* LocationManager.swift in Sources */,
+				A20013 /* DataStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		XCB0001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		XCB0002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		XCB1001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunShield/SunShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5KRQA7WPS2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SunShield;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SunShield needs your location to fetch real-time UV index data for your area.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sunshield.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		XCB1002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunShield/SunShield.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5KRQA7WPS2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunShield/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SunShield;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SunShield needs your location to fetch real-time UV index data for your area.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sunshield.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		XCB2001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunShieldWatch/SunShieldWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5KRQA7WPS2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunShieldWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SunShield;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SunShield needs your location to fetch real-time UV index data.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.sunshield.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sunshield.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		XCB2002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunShieldWatch/SunShieldWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5KRQA7WPS2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunShieldWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SunShield;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SunShield needs your location to fetch real-time UV index data.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.sunshield.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sunshield.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		XC00000 /* Build configuration list for PBXProject "SunShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XCB0001 /* Debug */,
+				XCB0002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		XC10000 /* Build configuration list for PBXNativeTarget "SunShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XCB1001 /* Debug */,
+				XCB1002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		XC20000 /* Build configuration list for PBXNativeTarget "SunShieldWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XCB2001 /* Debug */,
+				XCB2002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PRJ0000 /* Project object */;
+}
